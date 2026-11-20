@@ -1,14 +1,102 @@
-import type { ImgHTMLAttributes } from "react"
+import { cn } from "@/lib/utils"
+import { useId } from "react"
+import type { SVGAttributes } from "react"
 
-export default function AppLogoIcon(
-	props: ImgHTMLAttributes<HTMLImageElement>
-) {
+/**
+ * CG Consultancy mark. The navy parts follow `currentColor` so the mark can
+ * switch to white on dark surfaces; the gold G always stays brand gold.
+ */
+export default function AppLogoIcon({
+	className,
+	...props
+}: SVGAttributes<SVGElement>) {
+	const id = useId().replace(/[^a-zA-Z0-9_-]/g, "")
+
 	return (
-		<img
-			src="/default-monochrome-black.svg"
-			alt="Black Money logo icon"
-			aria-hidden="true"
-			{...props}
-		/>
+		<svg
+			xmlns="http://www.w3.org/2000/svg"
+			viewBox="-1 7 233 136"
+			role="img"
+			aria-label="CG Consultancy"
+			className={cn("text-[#042450] dark:text-white", className)}
+			{...props}>
+			<defs>
+				<mask
+					id={`${id}-c`}
+					maskUnits="userSpaceOnUse"
+					x="-20"
+					y="-20"
+					width="300"
+					height="200">
+					<rect
+						x="-20"
+						y="-20"
+						width="300"
+						height="200"
+						fill="#fff"
+					/>
+					<path
+						d="M185.67 47.88 A48 48 0 1 0 124.21 120.48"
+						fill="none"
+						stroke="#000"
+						strokeWidth="36"
+					/>
+				</mask>
+				<mask
+					id={`${id}-g`}
+					maskUnits="userSpaceOnUse"
+					x="-20"
+					y="-20"
+					width="300"
+					height="200">
+					<rect
+						x="-20"
+						y="-20"
+						width="300"
+						height="200"
+						fill="#fff"
+					/>
+					<path
+						d="M115.41 131.30 L118.33 132.65 L121.35 133.76 L124.43 134.64 L127.57 135.28 L130.74 135.69 L133.94 135.88 L137.14 135.85 L140.34 135.60 L143.51 135.16 L146.67 134.51 L149.79 133.68 L152.87 132.67 L155.91 131.49 L158.91 130.14 L161.85 128.64 L164.74 126.98 L167.57 125.18 L170.35 123.23 L173.08 121.15 L175.75 118.94 L178.37 116.60 L180.93 114.14 L183.44 111.55 L185.91 108.83 L188.32 106.00 L190.69 103.05 L193.01 99.97 L195.28 96.77 L197.52 93.44 L199.72 89.99 L201.88 86.41 L204.00 82.70 L206.06 78.84 L208.04 74.82 L209.92 70.63 L211.71 66.29 L213.40 61.77 L214.99 57.10 L216.47 52.25 L217.84 47.25 L208.16 44.75 L206.87 49.48 L205.47 54.03 L203.98 58.41 L202.40 62.63 L200.74 66.68 L198.98 70.57 L197.16 74.29 L195.26 77.84 L193.27 81.23 L191.17 84.42 L188.98 87.43 L186.71 90.24 L184.37 92.86 L181.97 95.29 L179.52 97.54 L177.04 99.59 L174.52 101.46 L171.99 103.14 L169.45 104.64 L166.92 105.97 L164.40 107.13 L161.90 108.11 L159.44 108.94 L157.02 109.62 L154.66 110.14 L152.35 110.53 L150.11 110.79 L147.94 110.92 L145.85 110.94 L143.84 110.86 L141.91 110.68 L140.07 110.42 L138.32 110.08 L136.65 109.68 L135.07 109.23 L133.56 108.72 L132.12 108.18 L130.75 107.61 L129.43 107.00 L128.16 106.37Z"
+						fill="#000"
+						stroke="#000"
+						strokeWidth="8"
+						strokeLinejoin="round"
+					/>
+				</mask>
+			</defs>
+			<path
+				d="M97.67 47.88 A48 48 0 1 0 97.67 112.12"
+				fill="none"
+				stroke="currentColor"
+				strokeWidth="28"
+				mask={`url(#${id}-c)`}
+			/>
+			<g
+				mask={`url(#${id}-g)`}
+				fill="currentColor">
+				<path
+					d="M198.00 80.00 A48 48 0 0 1 120.45 117.82"
+					fill="none"
+					stroke="currentColor"
+					strokeWidth="28"
+				/>
+				<path d="M152 74 H212.0 V100 H152Z" />
+			</g>
+			<path
+				d="M185.67 47.88 A48 48 0 1 0 124.21 120.48"
+				fill="none"
+				stroke="#E0A81C"
+				strokeWidth="28"
+			/>
+			<path
+				d="M115.41 131.30 L118.33 132.65 L121.35 133.76 L124.43 134.64 L127.57 135.28 L130.74 135.69 L133.94 135.88 L137.14 135.85 L140.34 135.60 L143.51 135.16 L146.67 134.51 L149.79 133.68 L152.87 132.67 L155.91 131.49 L158.91 130.14 L161.85 128.64 L164.74 126.98 L167.57 125.18 L170.35 123.23 L173.08 121.15 L175.75 118.94 L178.37 116.60 L180.93 114.14 L183.44 111.55 L185.91 108.83 L188.32 106.00 L190.69 103.05 L193.01 99.97 L195.28 96.77 L197.52 93.44 L199.72 89.99 L201.88 86.41 L204.00 82.70 L206.06 78.84 L208.04 74.82 L209.92 70.63 L211.71 66.29 L213.40 61.77 L214.99 57.10 L216.47 52.25 L217.84 47.25 L208.16 44.75 L206.87 49.48 L205.47 54.03 L203.98 58.41 L202.40 62.63 L200.74 66.68 L198.98 70.57 L197.16 74.29 L195.26 77.84 L193.27 81.23 L191.17 84.42 L188.98 87.43 L186.71 90.24 L184.37 92.86 L181.97 95.29 L179.52 97.54 L177.04 99.59 L174.52 101.46 L171.99 103.14 L169.45 104.64 L166.92 105.97 L164.40 107.13 L161.90 108.11 L159.44 108.94 L157.02 109.62 L154.66 110.14 L152.35 110.53 L150.11 110.79 L147.94 110.92 L145.85 110.94 L143.84 110.86 L141.91 110.68 L140.07 110.42 L138.32 110.08 L136.65 109.68 L135.07 109.23 L133.56 108.72 L132.12 108.18 L130.75 107.61 L129.43 107.00 L128.16 106.37Z"
+				fill="#E0A81C"
+			/>
+			<path
+				d="M226.00 10.00 L226.43 52.98 L198.21 42.79Z"
+				fill="#E0A81C"
+			/>
+		</svg>
 	)
 }

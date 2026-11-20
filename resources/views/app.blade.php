@@ -5,14 +5,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <meta name="application-name" content="{{ config('app.name', 'Money Black') }}">
+    <meta name="application-name" content="{{ config('app.name', 'CG Consultancy') }}">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <meta name="apple-mobile-web-app-title" content="{{ config('app.name', 'Money Black') }}">
+    <meta name="apple-mobile-web-app-title" content="{{ config('app.name', 'CG Consultancy') }}">
     <meta name="mobile-web-app-capable" content="yes">
-    <meta name="theme-color" content="#171717">
+    <meta name="theme-color" content="#042450">
     <meta name="description"
-        content="Track accounts, categories, transactions, and budget totals from one installable app.">
+        content="Procurement and tendering training, NGO procurement advisory and capacity building for businesses and professionals in Kenya. Train. Empower. Win.">
+    <meta property="og:site_name" content="{{ config('app.name', 'CG Consultancy') }}">
+    <meta property="og:image" content="{{ asset('og-image.png') }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="{{ asset('og-image.png') }}">
 
     {{-- Inline script to detect system dark mode preference and apply it immediately --}}
     <script>
@@ -42,7 +48,9 @@
 
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
     <link rel="manifest" href="/manifest.webmanifest">
 
     <link rel="preconnect" href="https://fonts.bunny.net">

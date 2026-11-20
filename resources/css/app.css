@@ -62,9 +62,9 @@
 }
 
 :root {
-    --brand-lime: #C8FF3D;
-    --brand-indigo: #2D1B69;
-    --brand-blend: color-mix(in oklab, var(--brand-indigo) 65%, var(--brand-lime) 35%);
+    --brand-gold: #E6A914;
+    --brand-navy: #102B50;
+    --brand-blend: color-mix(in oklab, var(--brand-navy) 65%, var(--brand-gold) 35%);
 
     --background: oklch(1 0 0);
     --foreground: oklch(0.145 0 0);
@@ -72,39 +72,39 @@
     --card-foreground: oklch(0.145 0 0);
     --popover: oklch(1 0 0);
     --popover-foreground: oklch(0.145 0 0);
-    --primary: var(--brand-indigo);
+    --primary: var(--brand-navy);
     --primary-foreground: #F9FAFB;
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
+    --secondary: var(--brand-gold);
+    --secondary-foreground: var(--brand-navy);
     --muted: oklch(0.97 0 0);
     --muted-foreground: oklch(0.556 0 0);
-    --accent: var(--brand-lime);
+    --accent: var(--brand-gold);
     --accent-foreground: #111827;
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.577 0.245 27.325);
     --border: oklch(0.922 0 0);
     --input: oklch(0.922 0 0);
     --ring: var(--brand-blend);
-    --chart-1: var(--brand-indigo);
-    --chart-2: var(--brand-lime);
+    --chart-1: var(--brand-navy);
+    --chart-2: var(--brand-gold);
     --chart-3: var(--brand-blend);
-    --chart-4: color-mix(in oklab, var(--brand-lime) 80%, white 20%);
-    --chart-5: color-mix(in oklab, var(--brand-indigo) 75%, black 25%);
+    --chart-4: color-mix(in oklab, var(--brand-gold) 80%, white 20%);
+    --chart-5: color-mix(in oklab, var(--brand-navy) 75%, black 25%);
     --radius: 0.625rem;
     --sidebar: oklch(0.985 0 0);
     --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: var(--brand-indigo);
+    --sidebar-primary: var(--brand-navy);
     --sidebar-primary-foreground: #F9FAFB;
-    --sidebar-accent: color-mix(in oklab, var(--brand-lime) 32%, white 68%);
+    --sidebar-accent: color-mix(in oklab, var(--brand-gold) 32%, white 68%);
     --sidebar-accent-foreground: #111827;
     --sidebar-border: oklch(0.922 0 0);
     --sidebar-ring: var(--brand-blend);
 }
 
 .dark {
-    --brand-lime: #C8FF3D;
-    --brand-indigo: #2D1B69;
-    --brand-blend: color-mix(in oklab, var(--brand-indigo) 50%, var(--brand-lime) 50%);
+    --brand-gold: #E6A914;
+    --brand-navy: #102B50;
+    --brand-blend: color-mix(in oklab, var(--brand-navy) 50%, var(--brand-gold) 50%);
 
     --background: oklch(0.145 0 0);
     --foreground: oklch(0.985 0 0);
@@ -112,29 +112,29 @@
     --card-foreground: oklch(0.985 0 0);
     --popover: oklch(0.145 0 0);
     --popover-foreground: oklch(0.985 0 0);
-    --primary: var(--brand-lime);
-    --primary-foreground: #111827;
-    --secondary: oklch(0.269 0 0);
+    --primary: var(--brand-gold);
+    --primary-foreground: var(--brand-navy);
+    --secondary: var(--brand-navy);
     --secondary-foreground: oklch(0.985 0 0);
     --muted: oklch(0.269 0 0);
     --muted-foreground: oklch(0.708 0 0);
-    --accent: color-mix(in oklab, var(--brand-indigo) 70%, white 30%);
+    --accent: color-mix(in oklab, var(--brand-navy) 70%, white 30%);
     --accent-foreground: #F9FAFB;
     --destructive: oklch(0.396 0.141 25.723);
     --destructive-foreground: oklch(0.637 0.237 25.331);
     --border: oklch(0.269 0 0);
     --input: oklch(0.269 0 0);
     --ring: var(--brand-blend);
-    --chart-1: var(--brand-lime);
-    --chart-2: color-mix(in oklab, var(--brand-lime) 58%, var(--brand-indigo) 42%);
-    --chart-3: var(--brand-indigo);
-    --chart-4: color-mix(in oklab, var(--brand-indigo) 80%, black 20%);
-    --chart-5: color-mix(in oklab, var(--brand-lime) 62%, white 38%);
+    --chart-1: var(--brand-gold);
+    --chart-2: color-mix(in oklab, var(--brand-gold) 58%, var(--brand-navy) 42%);
+    --chart-3: var(--brand-navy);
+    --chart-4: color-mix(in oklab, var(--brand-navy) 80%, black 20%);
+    --chart-5: color-mix(in oklab, var(--brand-gold) 62%, white 38%);
     --sidebar: oklch(0.205 0 0);
     --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: var(--brand-lime);
-    --sidebar-primary-foreground: #111827;
-    --sidebar-accent: color-mix(in oklab, var(--brand-indigo) 78%, white 22%);
+    --sidebar-primary: var(--brand-gold);
+    --sidebar-primary-foreground: var(--brand-navy);
+    --sidebar-accent: color-mix(in oklab, var(--brand-navy) 78%, white 22%);
     --sidebar-accent-foreground: oklch(0.985 0 0);
     --sidebar-border: oklch(0.269 0 0);
     --sidebar-ring: var(--brand-blend);
@@ -211,15 +211,15 @@
 @layer utilities {
     .bg-brand-gradient {
         background-image: linear-gradient(135deg,
-                var(--brand-indigo) 0%,
+                var(--brand-navy) 0%,
                 var(--brand-blend) 56%,
-                var(--brand-lime) 100%);
+                var(--brand-gold) 100%);
     }
 
     .text-brand-gradient {
         background-image: linear-gradient(135deg,
-                var(--brand-indigo) 0%,
-                var(--brand-lime) 100%);
+                var(--brand-navy) 0%,
+                var(--brand-gold) 100%);
         -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
@@ -277,7 +277,7 @@
     bottom: 8px;
     height: 3px;
     border-radius: 9999px;
-    background: linear-gradient(90deg, var(--brand-indigo), var(--brand-lime));
+    background: linear-gradient(90deg, var(--brand-navy), var(--brand-gold));
     opacity: var(--toast-progress-enabled);
     transform-origin: left center;
     transform: scaleX(1);

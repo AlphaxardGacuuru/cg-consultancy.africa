@@ -1,3 +1,5 @@
+import AppLogo from "@/components/app-logo"
+import AppLogoIcon from "@/components/app-logo-icon"
 import { Link } from "@/components/ui/link"
 import { Head } from "@/lib/spa"
 import { useApp } from "@/contexts/AppContext"
@@ -297,20 +299,11 @@ export default function Welcome({
 					<div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 gap-y-4 px-5 py-4 sm:px-8 lg:px-10">
 						<a
 							href="#home"
-							className="flex items-center gap-3"
 							aria-label="CG Consultancy home">
-							<span className="flex size-12 items-center justify-center rounded-full bg-[#102b50] text-lg font-black tracking-tight text-white ring-2 ring-[#e6a914] ring-offset-2">
-								CG
-							</span>
-							<span className="leading-tight">
-								<span className="block text-lg font-extrabold tracking-tight text-[#102b50] sm:text-xl">
-									CG Consultancy
-								</span>
-								<span className="mt-1 block text-[10px] font-semibold tracking-[0.24em] text-[#53677f] uppercase sm:text-xs">
-									Train <span className="px-1 text-[#e6a914]">|</span> Empower{" "}
-									<span className="px-1 text-[#e6a914]">|</span> Win
-								</span>
-							</span>
+							<AppLogo
+								iconClassName="h-11 text-[#042450] sm:h-13 dark:text-[#042450]"
+								textClassName="h-11 text-[#042450] sm:h-13 dark:text-[#042450]"
+							/>
 						</a>
 
 						<nav
@@ -440,8 +433,8 @@ export default function Welcome({
 												From knowledge to opportunity
 											</p>
 										</div>
-										<span className="flex size-12 items-center justify-center rounded-2xl bg-[#e6a914] text-[#102b50]">
-											<Target className="size-6" />
+										<span className="flex h-12 w-16 items-center justify-center rounded-2xl bg-white px-2.5">
+											<AppLogoIcon className="w-full text-[#042450] dark:text-[#042450]" />
 										</span>
 									</div>
 									<div className="grid gap-3 pt-5 sm:grid-cols-2">
@@ -1174,17 +1167,10 @@ export default function Welcome({
 
 				<footer className="bg-[#0b2241] text-white">
 					<div className="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-7 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
-						<div className="flex items-center gap-3">
-							<span className="flex size-10 items-center justify-center rounded-full border border-[#e6a914] text-sm font-black">
-								CG
-							</span>
-							<div>
-								<p className="font-bold">CG Consultancy</p>
-								<p className="text-xs tracking-[0.16em] text-white/55 uppercase">
-									Train. Empower. Win.
-								</p>
-							</div>
-						</div>
+						<AppLogo
+							iconClassName="h-10 text-white"
+							textClassName="h-10 text-white"
+						/>
 						<p className="text-sm text-white/55">
 							Procurement consultancy · NGO advisory · Capacity building
 						</p>

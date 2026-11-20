@@ -1,4 +1,4 @@
-const CACHE_NAME = "money-black-v2"
+const CACHE_NAME = "cg-consultancy-v1"
 const ASSETS_TO_CACHE = [
 	"/",
 	"/manifest.webmanifest",
@@ -9,6 +9,8 @@ const ASSETS_TO_CACHE = [
 	"/apple-touch-icon.png",
 	"/android-chrome-192x192.png",
 	"/android-chrome-512x512.png",
+	"/maskable-icon-192x192.png",
+	"/maskable-icon-512x512.png",
 ]
 
 self.addEventListener("install", (event) => {
